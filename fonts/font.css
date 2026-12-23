@@ -1,26 +1,16 @@
 @font-face {
   font-family: 'Neue Helvetica BQ Condensed';
   src: url('https://halohash/github.io/fonts/helv_cond.otf') format('opentype');
-  font-weight: 400;
-  font-style: normal;
-  font-stretch: condensed;
-  font-display: swap;
 }
 
 @font-face {
   font-family: 'Neue Helvetica BQ Italic Regular';
   src: url('https://halohash/github.io/fonts/helv_italic_reg.otf') format('opentype');
-  font-weight: 400;
-  font-style: italic;
-  font-display: swap;
 }
 
 @font-face {
   font-family: xbox-symb;
   src: url('https://halohash/github.io/fonts/segoe-xbox-symbol.ttf') format('truetype');
-  font-weight: 400;
-  font-style: italic;
-  font-display: swap;
 }
 
 .icon-microsoft-points:before {
