@@ -1,39 +1,39 @@
 @font-face {
   font-family: 'Neue Helvetica BQ Condensed';
-  src: url('https://halohash/github.io/fonts/helv_cond.otf') format('opentype');
+  src: url('https://halohash.github.io/fonts/helv_cond.otf') format('opentype');
 }
 
 @font-face {
   font-family: 'Neue Helvetica BQ Italic Regular';
-  src: url('https://halohash/github.io/fonts/helv_italic_reg.otf') format('opentype');
+  src: url('https://halohash.github.io/fonts/helv_italic_reg.otf') format('opentype');
 }
 
 @font-face {
   font-family: xbox-symb;
-  src: url('https://halohash/github.io/fonts/segoe-xbox-symbol.ttf') format('truetype');
+  src: url('https://halohash.github.io/fonts/segoe-xbox-symbol.ttf') format('truetype');
 }
 
 .icon-microsoft-points:before {
     font-family: xbox-symb;
-    content: "\uE3D3"
+    content: "\00E3D3"
 }
 
 .icon-xbox-logo:before {
     font-family: xbox-symb;
-    content: "\uE3E3"
+    content: "\00E3E3"
 }
 
 .icon-camera:before {
     font-family: xbox-symb;
-    content: "\uE33E"
+    content: "\00E33E"
 }
 
 .icon-hammer:before {
     font-family: xbox-symb;
-    content: "\uE388"
+    content: "\00E388"
 }
 
 .icon-gamerscore:before {
     font-family: xbox-symb;
-    content: "\uE3D5"
+    content: "\00E3D5"
 }
